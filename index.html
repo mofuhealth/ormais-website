@@ -95,6 +95,16 @@ h2{font-size:60px;line-height:1.05}
 .room h3{font-size:30px}
 .room p{margin:0;font-size:15px;line-height:1.7;color:var(--muted)}
 
+/* collection + silence */
+.collection-img{padding-top:120px}
+.collection-img img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.silence{position:relative;height:640px;overflow:hidden;background:#14110E}
+.silence img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.silence::after{content:"";position:absolute;inset:0;background:rgba(12,10,8,.3)}
+.silence-text{position:absolute;left:0;right:0;bottom:72px;z-index:1;display:flex;flex-direction:column;align-items:flex-end;text-align:right;gap:18px;color:#F4F1EC}
+.silence h2{max-width:380px}
+.silence h2{font-size:64px;line-height:1.05}
+
 /* trade */
 .trade{border-top:1px solid var(--line)}
 .trade .wrap{display:flex;flex-wrap:wrap;gap:48px 72px;align-items:flex-start;justify-content:space-between;padding-top:120px;padding-bottom:120px}
@@ -118,6 +128,11 @@ h2{font-size:60px;line-height:1.05}
   .hero h1{font-size:60px}
   h2,.edition h2{font-size:46px}
   .trade h2{font-size:40px}
+  .silence{height:520px}
+  .silence h2{font-size:44px}
+  .silence-text{align-items:flex-start;text-align:left;bottom:40px}
+  .silence img{object-position:70% 55%}
+  .collection-img{padding-top:80px}
   .section,.edition .wrap,.trade .wrap,.list .wrap{padding-top:96px;padding-bottom:96px}
 }
 @media (max-width:560px){
@@ -167,7 +182,7 @@ h2{font-size:60px;line-height:1.05}
 <p class="note">By invitation for the first release. Winter 2026.</p>
 </div>
 <div class="hero-img">
-<img src="images/hero-candle.jpg" alt="Ormaïs Paris candle in a matte black vessel with gold lettering, lit, beside an orange blossom" width="1024" height="1536">
+<img src="images/hero-v4.jpg" alt="Ormaïs Paris candle, lit on a dark oak console beside orange blossom" width="965" height="1448">
 </div>
 </section>
 
@@ -191,6 +206,11 @@ h2{font-size:60px;line-height:1.05}
 </div>
 </section>
 
+<section class="wrap collection-img">
+<img src="images/collection-v4.jpg" alt="The Ormaïs collection in Fleur d'Oranger de Provence: perfumed candle, reed diffuser, room spray and pillow spray on a dark oak console" loading="lazy" width="1536" height="1024">
+<p class="note" style="text-align:center;margin-top:20px">Bougie parfumée · Diffuseur d'ambiance · Spray d'ambiance · Brume d'oreiller</p>
+</section>
+
 <section id="residence" class="wrap section">
 <div class="center-head">
 <p class="eyebrow">The Residence</p>
@@ -198,11 +218,16 @@ h2{font-size:60px;line-height:1.05}
 <p class="lede" style="max-width:560px;font-size:16px">One signature scent, carried through the whole home in four forms.</p>
 </div>
 <div class="rooms">
-<div class="room"><img src="images/diffuser-noir.jpg" alt="Ormaïs reed diffuser in matte black with gold lettering" loading="lazy" width="1199" height="1312"><span class="roman">I</span><h3>Entrance</h3><p>The reed diffuser. The first impression, before anyone speaks.</p></div>
-<div class="room"><img src="images/candle-noir.jpg" alt="Ormaïs perfumed candle, lit, in matte black with gold lettering" loading="lazy" width="1024" height="1536"><span class="roman">II</span><h3>Salon</h3><p>The candle. Lit when the lights go down and the guests arrive.</p></div>
-<div class="room"><img src="images/roomspray-noir.jpg" alt="Ormaïs room spray in matte black with a gold cap" loading="lazy" width="1024" height="1536"><span class="roman">III</span><h3>Living spaces</h3><p>The room spray. A single pass to reset a space in seconds.</p></div>
-<div class="room"><img src="images/pillowspray-noir.jpg" alt="Ormaïs pillow mist in matte black with a gold cap" loading="lazy" width="1024" height="1536"><span class="roman">IV</span><h3>Bedroom</h3><p>The pillow mist. The last thing you notice before sleep.</p></div>
+<div class="room"><img src="images/p5-diffuser.jpg" alt="Ormaïs reed diffuser in matte black with gold lettering" loading="lazy" width="374" height="496"><span class="roman">I</span><h3>Entrance</h3><p>The reed diffuser. The first impression, before anyone speaks.</p></div>
+<div class="room"><img src="images/p4-candle.jpg" alt="Ormaïs perfumed candle, lit, in matte black with gold lettering" loading="lazy" width="1134" height="1513"><span class="roman">II</span><h3>Salon</h3><p>The candle. Lit when the lights go down and the guests arrive.</p></div>
+<div class="room"><img src="images/p5-roomspray.jpg" alt="Ormaïs room spray in matte black with a gold cap" loading="lazy" width="374" height="496"><span class="roman">III</span><h3>Living spaces</h3><p>The room spray. A single pass to reset a space in seconds.</p></div>
+<div class="room"><img src="images/p5-pillowmist.jpg" alt="Ormaïs pillow mist on a linen bed" loading="lazy" width="374" height="496"><span class="roman">IV</span><h3>Bedroom</h3><p>The pillow mist. The last thing you notice before sleep.</p></div>
 </div>
+</section>
+
+<section class="silence" aria-label="Silence has a scent">
+<img src="images/silence-v2.jpg" alt="" loading="lazy">
+<div class="silence-text wrap"><p class="eyebrow" style="color:#E2C17F">The quiet between moments</p><h2>Silence has a scent.</h2></div>
 </section>
 
 <section id="trade" class="trade">
