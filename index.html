@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ormaïs Paris — Scent, for the finished room</title>
-<meta name="description" content="Ormaïs Paris, maison de parfum d'intérieur. Fleur d'Oranger de Provence: the radiant freshness of orange blossom, with neroli and jasmine sambac. Home fragrance for private residences and hotels, in candle, reed diffuser, room spray and pillow mist.">
+<meta name="description" content="Ormaïs Paris, maison de parfum d'intérieur. Ormaïs Paris home fragrance. Fleur d'Oranger de Provence, with orange blossom, neroli and jasmine sambac, as a perfumed candle, reed diffuser, room spray and pillow spray. Gift set available.">
 <meta property="og:title" content="Ormaïs Paris — Scent, for the finished room">
 <meta property="og:description" content="Fragrance composed for private residences and hotels. One signature scent: Fleur d'Oranger de Provence.">
 <meta property="og:image" content="https://ormais.com/images/hero-v4.jpg">
@@ -105,6 +105,12 @@ h2{font-size:60px;line-height:1.05}
 .silence h2{max-width:380px}
 .silence h2{font-size:64px;line-height:1.05}
 
+/* coffret */
+.coffret{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;max-width:960px;margin:0 auto}
+.coffret-item{display:flex;flex-direction:column;align-items:center;gap:16px}
+.coffret-item img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.coffret-item span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--faint)}
+
 /* trade */
 .trade{border-top:1px solid var(--line)}
 .trade .wrap{display:flex;flex-wrap:wrap;gap:48px 72px;align-items:flex-start;justify-content:space-between;padding-top:120px;padding-bottom:120px}
@@ -149,6 +155,8 @@ h2{font-size:60px;line-height:1.05}
   .trade h2{font-size:32px}
   .fact b{font-size:32px}
   .fact b.note-b{font-size:20px}
+  .coffret{gap:12px}
+  .coffret-item span{font-size:9px;letter-spacing:.12em;text-align:center}
   .facts{grid-template-columns:minmax(0,1fr)}
   .strip i{display:none}
   .strip .wrap{gap:10px 28px}
@@ -162,7 +170,8 @@ h2{font-size:60px;line-height:1.05}
 <nav class="nav" aria-label="Main">
 <a href="#scent">The Scent</a>
 <a href="#residence">The Residence</a>
-<a href="#trade">Hotels &amp; Trade</a>
+<a href="#coffret">Le Coffret</a>
+<a href="#trade">Trade</a>
 </nav>
 <div class="header-actions">
 <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode">
@@ -178,7 +187,7 @@ h2{font-size:60px;line-height:1.05}
 <div class="hero-text">
 <p class="eyebrow">Maison de parfum d'intérieur</p>
 <h1>Scent, for the<br><em>finished</em> room.</h1>
-<p class="lede" style="max-width:460px">Fragrance composed for private residences and hotels. One signature scent, considered like furniture, worn like perfume.</p>
+<p class="lede" style="max-width:460px">Home fragrance, composed like a fine perfume. One signature scent, considered like furniture, worn like perfume.</p>
 <div><a class="btn" href="mailto:info@ormais.com?subject=First%20access">Request first access</a></div>
 <p class="note">By invitation for the first release. Winter 2026.</p>
 </div>
@@ -231,10 +240,24 @@ h2{font-size:60px;line-height:1.05}
 <div class="silence-text wrap"><p class="eyebrow" style="color:#E2C17F">The quiet between moments</p><h2>Silence has a scent.</h2></div>
 </section>
 
+<section id="coffret" class="wrap section">
+<div class="center-head">
+<p class="eyebrow">Le Coffret</p>
+<h2>The gift set.</h2>
+<p class="lede" style="max-width:560px;font-size:16px">The three room fragrances together: the perfumed candle, the reed diffuser and the room spray, in Fleur d'Oranger de Provence.</p>
+</div>
+<div class="coffret">
+<div class="coffret-item"><img src="images/p4-candle.jpg" alt="Ormaïs perfumed candle" loading="lazy" width="1134" height="1513"><span>Bougie parfumée</span></div>
+<div class="coffret-item"><img src="images/p5-diffuser.jpg" alt="Ormaïs reed diffuser" loading="lazy" width="374" height="496"><span>Diffuseur d'ambiance</span></div>
+<div class="coffret-item"><img src="images/p5-roomspray.jpg" alt="Ormaïs room spray" loading="lazy" width="374" height="496"><span>Spray d'ambiance</span></div>
+</div>
+<div style="text-align:center;margin-top:56px"><a class="btn" href="mailto:info@ormais.com?subject=Le%20Coffret">Reserve a coffret</a></div>
+</section>
+
 <section id="trade" class="trade">
 <div class="wrap">
 <div class="trade-head">
-<p class="eyebrow">Hotels, Trade &amp; Residences</p>
+<p class="eyebrow">Trade · Hotels &amp; Residences</p>
 <h2>For hotels, interior designers, developers and private residences.</h2>
 </div>
 <div class="trade-body">
