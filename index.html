@@ -97,7 +97,7 @@ h2{font-size:60px;line-height:1.05}
 
 /* collection + silence */
 .collection-img{padding-top:120px}
-.collection-img img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.collection-img img{width:100%;aspect-ratio:5/2;object-fit:cover;object-position:center}
 .silence{position:relative;height:640px;overflow:hidden;background:#14110E}
 .silence img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%}
 .silence::after{content:"";position:absolute;inset:0;background:rgba(12,10,8,.3)}
@@ -133,6 +133,7 @@ h2{font-size:60px;line-height:1.05}
   .silence-text{align-items:flex-start;text-align:left;bottom:40px}
   .silence img{object-position:70% 55%}
   .collection-img{padding-top:80px}
+  .collection-img img{aspect-ratio:3/2}
   .section,.edition .wrap,.trade .wrap,.list .wrap{padding-top:96px;padding-bottom:96px}
 }
 @media (max-width:560px){
@@ -206,9 +207,9 @@ h2{font-size:60px;line-height:1.05}
 </div>
 </section>
 
-<section class="wrap collection-img">
-<img src="images/collection-v4.jpg" alt="The Ormaïs collection in Fleur d'Oranger de Provence: perfumed candle, reed diffuser, room spray and pillow spray on a dark oak console" loading="lazy" width="1536" height="1024">
-<p class="note" style="text-align:center;margin-top:20px">Bougie parfumée · Diffuseur d'ambiance · Spray d'ambiance · Brume d'oreiller</p>
+<section class="collection-img">
+<img src="images/collection-wide.jpg" alt="The Ormaïs collection in Fleur d'Oranger de Provence: perfumed candle, reed diffuser, room spray and pillow spray on a dark oak console" loading="lazy" width="2400" height="960">
+<div class="wrap"><p class="note" style="text-align:center;margin-top:20px">Bougie parfumée · Diffuseur d'ambiance · Spray d'ambiance · Brume d'oreiller</p></div>
 </section>
 
 <section id="residence" class="wrap section">
