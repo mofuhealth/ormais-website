@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ormaïs Paris — Scent, for the finished room</title>
-<meta name="description" content="Ormaïs Paris, maison de parfum d'intérieur. Home fragrance composed for private residences and hotels: one scent for each place, in candle, reed diffuser, room spray and pillow mist.">
+<meta name="description" content="Ormaïs Paris, maison de parfum d'intérieur. Home fragrance composed for private residences and hotels. Fleur d'Oranger de Provence, our signature scent, in candle, reed diffuser, room spray and pillow mist.">
 <meta property="og:title" content="Ormaïs Paris — Scent, for the finished room">
-<meta property="og:description" content="Fragrance composed for private residences and hotels. Each scent is one place, remembered exactly.">
+<meta property="og:description" content="Fragrance composed for private residences and hotels. One signature scent: Fleur d'Oranger de Provence.">
 <meta property="og:image" content="https://ormais.com/images/hero-candle.jpg">
 <meta name="theme-color" content="#0B0A09">
 <script>
@@ -70,19 +70,6 @@ h2{font-size:60px;line-height:1.05}
 .strip .wrap{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:center;padding-top:26px;padding-bottom:26px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--faint)}
 .strip i{font-style:normal;color:var(--gold)}
 
-/* places */
-.section{padding-top:140px;padding-bottom:120px}
-.section-head{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-end;margin-bottom:72px}
-.section-head .lede{max-width:400px;font-size:16px}
-.places{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-.place{background:var(--bg);padding:40px 28px;display:flex;flex-direction:column;gap:18px;min-height:340px}
-.place.limited{background:var(--bg-edition)}
-.place .num{font-size:11px;letter-spacing:.3em;color:var(--faint)}
-.place.limited .num{color:var(--gold)}
-.place h3{font-size:34px;line-height:1.1}
-.place p{margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;line-height:1.45;color:var(--muted)}
-.place .notes{margin-top:auto;font-family:'Jost',sans-serif;font-style:normal;font-size:12px;letter-spacing:.12em;line-height:1.8;color:var(--gold);text-transform:uppercase}
-
 /* edition */
 .edition{background:var(--bg-edition);border-top:1px solid var(--line-edition);border-bottom:1px solid var(--line-edition)}
 .edition .wrap{display:flex;flex-wrap:wrap;gap:72px;align-items:center;padding-top:140px;padding-bottom:140px}
@@ -94,6 +81,7 @@ h2{font-size:60px;line-height:1.05}
 .fact span{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--faint)}
 .fact b{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:40px;line-height:1.1}
 .fact small{font-size:13px;color:var(--faint)}
+.fact b.note-b{font-size:26px;line-height:1.25}
 
 /* residence */
 .center-head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px;margin-bottom:80px}
@@ -140,8 +128,9 @@ h2{font-size:60px;line-height:1.05}
   .hero-img img{aspect-ratio:4/5}
   h2,.edition h2{font-size:38px}
   .trade h2{font-size:32px}
-  .place{min-height:0}
   .fact b{font-size:32px}
+  .fact b.note-b{font-size:20px}
+  .facts{grid-template-columns:minmax(0,1fr)}
   .strip i{display:none}
   .strip .wrap{gap:10px 28px}
 }
@@ -152,8 +141,7 @@ h2{font-size:60px;line-height:1.05}
 <header class="wrap site-header">
 <a href="#top" class="logo" aria-label="Ormaïs Paris, back to top"><b>ORMAÏS</b><small>PARIS</small></a>
 <nav class="nav" aria-label="Main">
-<a href="#places">The Places</a>
-<a href="#edition">Saint-Tropez Winter</a>
+<a href="#scent">The Scent</a>
 <a href="#residence">The Residence</a>
 <a href="#trade">Hotels &amp; Trade</a>
 </nav>
@@ -171,7 +159,7 @@ h2{font-size:60px;line-height:1.05}
 <div class="hero-text">
 <p class="eyebrow">Maison de parfum d'intérieur</p>
 <h1>Scent, for the<br><em>finished</em> room.</h1>
-<p class="lede" style="max-width:460px">Fragrance composed for private residences and hotels. Each scent is one place, remembered exactly. Considered like furniture, worn like perfume.</p>
+<p class="lede" style="max-width:460px">Fragrance composed for private residences and hotels. One signature scent, considered like furniture, worn like perfume.</p>
 <div><a class="btn" href="mailto:info@ormais.com?subject=First%20access">Request first access</a></div>
 <p class="note">By invitation for the first release. Winter 2026.</p>
 </div>
@@ -184,35 +172,18 @@ h2{font-size:60px;line-height:1.05}
 <span>Bougie parfumée</span><i>·</i><span>Diffuseur</span><i>·</i><span>Spray d'ambiance</span><i>·</i><span>Brume d'oreiller</span>
 </div></div>
 
-<section id="places" class="wrap section">
-<div class="section-head">
-<div style="display:flex;flex-direction:column;gap:20px">
-<p class="eyebrow">The Places</p>
-<h2>Five places.<br>One nose.</h2>
-</div>
-<p class="lede">Not a mood or a season. A real hour, in a real place, before the memory fades. Released one at a time.</p>
-</div>
-<div class="places">
-<article class="place"><span class="num">N° 01</span><h3>Cairo Night</h3><p>Leaving the pyramids as the stone gives back the day's heat.</p><p class="notes">Incense · Jasmine · Warm stone</p></article>
-<article class="place"><span class="num">N° 02</span><h3>Bangkok Rooftop</h3><p>3 a.m. above the city, the last fireworks still in the air.</p><p class="notes">Lemongrass · Smoke · Night air</p></article>
-<article class="place"><span class="num">N° 03</span><h3>Bali First Light</h3><p>A Nusa Dua courtyard at 5 a.m., barefoot on cool stone.</p><p class="notes">Frangipani · Sea salt · Dew</p></article>
-<article class="place"><span class="num">N° 04</span><h3>Paris Dimanche</h3><p>Sunday morning by Gare de Lyon, espresso and steam.</p><p class="notes">Espresso · Warm brioche · Steam</p></article>
-<article class="place limited"><span class="num">N° 05 · Limited</span><h3>Saint-Tropez Winter</h3><p>December, after the crowds leave and the sea gets loud.</p><p class="notes">Night orange blossom · Salt · Sun-dried earth</p></article>
-</div>
-</section>
-
-<section id="edition" class="edition">
+<section id="scent" class="edition">
 <div class="wrap">
 <div class="edition-text">
-<p class="eyebrow">Édition limitée · Winter only</p>
-<h2>Saint-Tropez<br><em>Winter</em></h2>
-<p class="lede" style="max-width:480px">Orange blossom harvested at night, salt off the winter sea, the dry earth of the vineyards at four in the afternoon. For the people who go home too, and bring the sun with them.</p>
+<p class="eyebrow">The Signature Scent</p>
+<h2>Fleur d'Oranger<br><em>de Provence</em></h2>
+<p class="lede" style="max-width:480px">Sunlit orange blossom, luminous citrus and soft woods. Composed like a fine fragrance, made for the home.</p>
 </div>
 <div class="facts">
-<div class="fact"><span>Edition</span><b>300</b><small>Hand-numbered</small></div>
-<div class="fact"><span>Release</span><b>Dec.</b><small>Once a year</small></div>
-<div class="fact"><span>Vessel</span><b>Gold</b><small>Matte glass</small></div>
-<div class="fact"><span>Access</span><b>List</b><small>Members first</small></div>
+<div class="fact"><span>Top</span><b class="note-b">Bergamot · Mandarin zest</b></div>
+<div class="fact"><span>Heart</span><b class="note-b">Orange blossom · Neroli · Jasmine</b></div>
+<div class="fact"><span>Base</span><b class="note-b">White musk · Amberwood · Cedar</b></div>
+<div class="fact"><span>Forms</span><b class="note-b">Candle · Diffuser · Room spray · Pillow mist</b></div>
 </div>
 </div>
 </section>
@@ -221,7 +192,7 @@ h2{font-size:60px;line-height:1.05}
 <div class="center-head">
 <p class="eyebrow">The Residence</p>
 <h2>One scent, room by room.</h2>
-<p class="lede" style="max-width:560px;font-size:16px">Choose a place, and carry it through the whole home in four forms.</p>
+<p class="lede" style="max-width:560px;font-size:16px">One signature scent, carried through the whole home in four forms.</p>
 </div>
 <div class="rooms">
 <div class="room"><img src="images/diffuser-noir.jpg" alt="Ormaïs reed diffuser in matte black with gold lettering" loading="lazy" width="1199" height="1312"><span class="roman">I</span><h3>Entrance</h3><p>The reed diffuser. The first impression, before anyone speaks.</p></div>
@@ -248,7 +219,7 @@ h2{font-size:60px;line-height:1.05}
 <div class="wrap">
 <p class="eyebrow">Now boarding</p>
 <h2>The first release is by invitation.</h2>
-<p class="lede" style="font-size:16px">Write to us for first access to each place as it is released, and follow the house on Instagram.</p>
+<p class="lede" style="font-size:16px">Write to us for first access to the first release, and follow the house on Instagram.</p>
 <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:8px">
 <a class="btn" href="mailto:info@ormais.com?subject=First%20access">Request first access</a>
 <a class="btn-line" href="https://www.instagram.com/ormais_paris">@ormais_paris</a>
