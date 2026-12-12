@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ormaïs Paris — Scent, for the finished room</title>
-<meta name="description" content="Ormaïs Paris, maison de parfum d'intérieur. Ormaïs Paris home fragrance. Fleur d'Oranger de Provence, with orange blossom, neroli and jasmine sambac, as a perfumed candle, reed diffuser, room spray and pillow spray. Gift set available.">
+<meta name="description" content="Ormaïs Paris, maison de parfum d'intérieur. Ormaïs Paris home fragrance. Fleur d'Oranger de Provence, with orange blossom, neroli and jasmine sambac, as a perfumed candle, reed diffuser, room spray and pillow spray. Gift set and Huile de parfum roll-ons available.">
 <meta property="og:title" content="Ormaïs Paris — Scent, for the finished room">
 <meta property="og:description" content="Fragrance composed for private residences and hotels. One signature scent: Fleur d'Oranger de Provence.">
 <meta property="og:image" content="https://ormais.com/images/hero-v4.jpg">
@@ -111,6 +111,18 @@ h2{font-size:60px;line-height:1.05}
 .coffret-item img{width:100%;aspect-ratio:3/4;object-fit:cover}
 .coffret-item span{font-size:12px;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
 
+/* huile de parfum */
+.huile{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.huile-inner{display:flex;flex-wrap:wrap;gap:64px;align-items:center;padding-top:120px;padding-bottom:120px}
+.huile-text{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:26px}
+.huile-text h2 em{color:var(--gold)}
+.huile-products{flex:1 1 460px;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.huile-products figure{margin:0;display:flex;flex-direction:column;gap:16px}
+.huile-card{background:#FEFEFE;aspect-ratio:3/4;overflow:hidden}
+.huile-card img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.huile-products figcaption{font-family:'Cormorant Garamond',serif;font-size:26px;display:flex;flex-direction:column;gap:6px}
+.huile-products figcaption span{font-family:'Jost',sans-serif;font-size:12px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+
 /* trade */
 .trade{border-top:1px solid var(--line)}
 .trade .wrap{display:flex;flex-wrap:wrap;gap:48px 72px;align-items:flex-start;justify-content:space-between;padding-top:120px;padding-bottom:120px}
@@ -130,7 +142,9 @@ h2{font-size:60px;line-height:1.05}
 .footer-links{display:flex;flex-wrap:wrap;gap:28px}
 
 @media (max-width:900px){
-  .nav{display:none}
+  .nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:24px;font-size:11px;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+  .nav a{white-space:nowrap}
+  .huile-inner{padding-top:96px;padding-bottom:96px}
   .hero h1{font-size:60px}
   h2,.edition h2{font-size:46px}
   .trade h2{font-size:40px}
@@ -156,6 +170,9 @@ h2{font-size:60px;line-height:1.05}
   .fact b{font-size:32px}
   .fact b.note-b{font-size:20px}
   .coffret{gap:12px}
+  .huile-products{gap:14px}
+  .huile-products figcaption{font-size:22px}
+  .huile-products figcaption span{font-size:10px;letter-spacing:.12em}
   .coffret-item span{font-size:9px;letter-spacing:.12em;text-align:center}
   .facts{grid-template-columns:minmax(0,1fr)}
   .strip i{display:none}
@@ -171,6 +188,7 @@ h2{font-size:60px;line-height:1.05}
 <a href="#scent">The Scent</a>
 <a href="#residence">The Residence</a>
 <a href="#coffret">Le Coffret</a>
+<a href="#huile">Huile de parfum</a>
 <a href="#trade">Trade</a>
 </nav>
 <div class="header-actions">
@@ -252,6 +270,21 @@ h2{font-size:60px;line-height:1.05}
 <div class="coffret-item"><img src="images/p5-roomspray.jpg" alt="Ormaïs room spray" loading="lazy" width="374" height="496"><span>Spray d'ambiance</span></div>
 </div>
 <div style="text-align:center;margin-top:56px"><a class="btn" href="mailto:info@ormais.com?subject=Le%20Coffret">Reserve a coffret</a></div>
+</section>
+
+<section id="huile" class="huile">
+<div class="wrap huile-inner">
+<div class="huile-text">
+<p class="eyebrow">Huile de parfum</p>
+<h2>Perfume, <em>privately.</em></h2>
+<p class="lede" style="max-width:440px">A perfume oil in a 10 ml roll-on. It stays close to the skin: noticed by you and the person beside you, never by the whole room. Made for travel. No spray, no cloud.</p>
+<a class="btn" href="mailto:info@ormais.com?subject=Huile%20de%20parfum">Request first access</a>
+</div>
+<div class="huile-products">
+<figure><div class="huile-card"><img src="images/huile-femme.jpg" alt="Ormaïs Huile de Parfum Femme, 10 ml roll-on with gold roller ball" loading="lazy" width="1024" height="1536"></div><figcaption>Femme<span>Huile de parfum · 10 ml</span></figcaption></figure>
+<figure><div class="huile-card"><img src="images/huile-homme.jpg" alt="Ormaïs Huile de Parfum Homme, 10 ml roll-on with gold roller ball" loading="lazy" width="1024" height="1536"></div><figcaption>Homme<span>Huile de parfum · 10 ml</span></figcaption></figure>
+</div>
+</div>
 </section>
 
 <section id="trade" class="trade">
